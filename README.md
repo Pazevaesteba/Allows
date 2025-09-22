@@ -1,0 +1,2 @@
+# Allows
+Sitios Permitidos
